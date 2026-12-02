@@ -1,31 +1,26 @@
 # Anirban Mudi — AI Product & Platform Leadership Portfolio
 
-A responsive, static portfolio website designed for GitHub Pages.
+This repository contains the source files for Anirban Mudi’s professional portfolio website:  
+https://anirban-mudi.github.io/
 
-## Publish with GitHub Pages
+The portfolio presents experience and perspectives across AI product management, enterprise AI platforms, agentic AI, digital product strategy, and life-sciences software.
 
-1. Create or open the repository named `anirban-mudi.github.io`.
-2. Upload the contents of this folder to the repository root (not the enclosing folder).
-4. Update placeholder LinkedIn, GitHub and email links in `contact.html`.
-5. In repository **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. Visit `https://anirban-mudi.github.io` after the deployment completes.
+## What this repository contains
 
-## Customize before publishing
+- **Homepage (`index.html`)** — introduction and selected portfolio work.
+- **Profile (`profile.html`)** — professional background, product leadership focus, and areas of expertise.
+- **Case studies (`case-studies.html`)** — examples of product and platform initiatives, including scientific knowledge experiences, AI platform foundations, workflow design, and agentic instrument integration.
+- **Thought leadership (`thought-leadership.html`)** — published articles, presentations, and industry participation.
+- **Contact (`contact.html`)** — professional contact and social links.
+- **Assets (`assets/`)** — shared website styles and JavaScript used for presentation and navigation.
+- **Pages CMS configuration (`.pages.yml`)** — configuration for accessing the existing website files through Pages CMS.
 
-- Verify all case study claims and metrics before publishing. The connector case study is intentionally worded as a high-level summary; confirm exact scope and permitted disclosure.
-- Add links to your published articles in `thought-leadership.html`.
-- Replace generic LinkedIn link with your actual profile.
-- Add your professional email in `contact.html`.
-- Optionally add a custom domain in **Settings → Pages**.
+## Purpose
 
-## Files
+The repository serves as the source of the portfolio website and a public overview of professional work and thought leadership. It is intended to help recruiters, product and technology leaders, and collaborators understand the portfolio’s focus and explore selected work.
 
-- `index.html` — homepage
-- `profile.html` — professional profile
-- `case-studies.html` — four portfolio case studies
-- `thought-leadership.html` — article and insight cards
-- `contact.html` — contact links
-- `assets/css/style.css` — responsive styling
-- `assets/js/main.js` — mobile navigation and current year
+Case studies are presented at a high level and should contain only information approved for public disclosure. Detailed customer information, confidential product plans, proprietary architecture, and sensitive business data are not included.
 
-No build tools or dependencies are required.
+## Website implementation
+
+The site is built with static HTML, CSS, and JavaScript and is published using GitHub Pages. It has no application build step or package dependencies.
