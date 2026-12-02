@@ -19,7 +19,7 @@ The portfolio presents experience and perspectives across AI product management,
 
 The repository serves as the source of the portfolio website and a public overview of professional work and thought leadership. It is intended to help recruiters, product and technology leaders, and collaborators understand the portfolio’s focus and explore selected work.
 
-Case studies are presented at a high level and should contain only information approved for public disclosure. Detailed customer information, confidential product plans, proprietary architecture, and sensitive business data are not included.
+Case studies are presented at a high level and contain representative information as part of the portfolio. No proprietary information is part of this portfolio. 
 
 ## Website implementation
 
