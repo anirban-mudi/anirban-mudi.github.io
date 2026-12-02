@@ -1,0 +1,51 @@
+# Pages CMS configuration for the static HTML portfolio.
+# HTML pages are exposed as source editors; this does not convert them into visual fields.
+content:
+  - name: pages
+    label: Website pages
+    type: group
+    items:
+      - name: home
+        label: Home page
+        type: file
+        path: index.html
+        format: code
+      - name: profile
+        label: Profile
+        type: file
+        path: profile.html
+        format: code
+      - name: case_studies
+        label: Case studies
+        type: file
+        path: case-studies.html
+        format: code
+      - name: thought_leadership
+        label: Thought leadership
+        type: file
+        path: thought-leadership.html
+        format: code
+      - name: contact
+        label: Contact
+        type: file
+        path: contact.html
+        format: code
+
+  - name: styles
+    label: Styles and scripts
+    type: group
+    items:
+      - name: stylesheet
+        label: Main stylesheet
+        type: file
+        path: assets/css/style.css
+        format: code
+      - name: javascript
+        label: Site JavaScript
+        type: file
+        path: assets/js/main.js
+        format: code
+
+settings:
+  content:
+    merge: true
